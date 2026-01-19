@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coffee Haven</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1>Coffee Haven ☕</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#cart">Cart (<span id="cartCount">0</span>)</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h2>Fresh Coffee. Real Taste.</h2>
+  <p>Brewed daily by people who actually care.</p>
+  <button onclick="scrollToMenu()">Order Now</button>
+</section>
+
+<section id="menu" class="menu">
+  <h2>Our Menu</h2>
+  <div class="menu-grid" id="menuItems"></div>
+</section>
+
+<section id="cart" class="cart">
+  <h2>Your Cart</h2>
+  <div id="cartItems"></div>
+  <h3 id="totalPrice">Total: ₹0</h3>
+  <button onclick="checkout()">Checkout</button>
+</section>
+
+<footer>
+  <p>© 2026 Coffee Haven</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
